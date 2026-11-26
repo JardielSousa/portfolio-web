@@ -7,7 +7,149 @@
     <title>portfolio-web</title>
   </head>
   <body>
-    <div id="app"></div>
+    <main class="resume-container">
+      <!-- CABEÇALHO -->
+      <header>
+        <div class="header-title">
+          <h1>Jardiel de Araujo Sousa</h1>
+          <p>Desenvolvedor Backend | Arquitetura de Microsserviços</p>
+        </div>
+        <ul class="contact-list">
+          <li>📍 Teresina, Piaui (Remoto | Híbrido)</li>
+          <li>✉️ <a href="mailto:jardiel.sousa@gmail.com">jardiel.sousa@gmail.com</a></li>
+          <li>📱 <a href="tel:+5500900000000">+55 (86) 9 9441.0241</a></li>
+          <li>🔗 <a href="https://linkedin.com/in/jardielsousa/" target="_blank">linkedin.com/in/jardielsousa/</a></li>
+          <li>💻 <a href="https://github.com/JardielSousa" target="_blank">github.com/JardielSousa</a></li>
+        </ul>
+      </header>
+
+      <!-- COLUNA PRINCIPAL -->
+      <div class="main-column">
+        <!-- RESUMO PROFISSIONAL -->
+        <section>
+          <h2>Resumo Profissional</h2>
+          <p class="exp-description">
+            Desenvolvedor de Software | Back-end Java
+            Profissional de TI com trajetória iniciada em 2006 e atuação em desenvolvimento desde 2013. Sólida experiência no ecossistema Java (Spring Boot, Spring MVC, Spring Security, Spring Data e Jakarta EE) e construção de APIs REST e microsserviços. Conhecimentos em JavaScript, TypeScript, Python, bancos relacionais e NoSQL, além de práticas modernas de Docker, Kubernetes, CI/CD e integração com IA generativa aplicada ao desenvolvimento.
+          </p>
+        </section>
+
+        <!-- EXPERIÊNCIA PROFISSIONAL -->
+        <section>
+          <h2>Experiência Profissional</h2>
+
+          <div id="experiencia">Carregando....</div>
+
+        </section>
+
+        <!-- PROJETOS RELEVANTES (Opcional, ótimo para destacar GitHub) -->
+        <!-- <section>
+          <h2>Projetos & Contribuições</h2>
+          <div class="experience-item">
+            <div class="exp-header">
+              <span class="exp-role">Nome do Projeto Open Source ou Pessoal</span>
+              <span class="exp-date"><a href="https://github.com/seu-usuario/projeto" target="_blank">Ver código
+                  ↗</a></span>
+            </div>
+            <p class="exp-description">
+              Breve descrição do problema resolvido, arquitetura utilizada e impacto (ex.: API de gerenciamento financeiro
+              com autenticação JWT e documentação OpenAPI/Swagger).
+            </p>
+          </div>
+        </section> -->
+      </div>
+
+      <!-- BARRA LATERAL -->
+      <aside class="sidebar-column">
+        <!-- STACK TÉCNICA -->
+        <section>
+          <h2>Stack Técnica</h2>
+
+          <div class="skill-group">
+            <h3>Linguagens & Backend</h3>
+            <div class="tech-tags">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Spring Security</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Node.js</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Banco de Dados</h3>
+            <div class="tech-tags">
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Redis</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>DevOps & Ferramentas</h3>
+            <div class="tech-tags">
+              <span class="tag">Docker</span>
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">CI | CD</span>
+              <span class="tag">Linux</span>
+              <span class="tag">Kafka</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <div class="tech-tags">
+              <span class="tag">JavaScript (ES6+)</span>
+              <span class="tag">Angular</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- FORMAÇÃO ACADÊMICA -->
+        <section>
+          <h2>Formação</h2>
+          <div class="edu-item">
+            <div class="edu-title">Pós-Graduação em Inteligência Artificial e Tecnologia na Gestão Pública</div>
+            <div class="edu-inst">Gran Centro Universitário</div>
+            <div class="edu-date">2025 – 2025</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-title">Tecnólogo em Ciência de Dados</div>
+            <div class="edu-inst">Centro Universitário FAVIP Wyden</div>
+            <div class="edu-date">2021 – 2024</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-title">Técnico em Informática</div>
+            <div class="edu-inst">Instituto Federal do Piauí - IFPI</div>
+            <div class="edu-date">2006 – 2007</div>
+          </div>
+        </section>
+
+        <!-- CERTIFICAÇÕES -->
+        <!-- <section>
+          <h2>Certificações</h2>
+          <div class="edu-item">
+            <div class="edu-title">AWS Certified Cloud Practitioner</div>
+            <div class="edu-date">Amazon Web Services • 2024</div>
+          </div>
+        </section> -->
+
+        <!-- IDIOMAS -->
+        <section>
+          <h2>Idiomas</h2>
+          <ul class="lang-list">
+            <li><span>Português</span> <strong>Nativo</strong></li>
+            <li><span>Inglês</span> <strong>Técnico | Leitura</strong></li>
+            <li><span>Espanhol</span> <strong>Básico</strong></li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
