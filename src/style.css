@@ -61,6 +61,10 @@ header {
   font-weight: 500;
 }
 
+.header-contact-list {
+  margin-top: 0.75rem;
+}
+
 .contact-list {
   list-style: none;
   font-size: 0.9rem;
@@ -73,6 +77,12 @@ header {
   color: #e2e8f0;
   text-decoration: none;
   transition: color 0.2s;
+}
+
+.github-icon,
+.gitlab-icon {
+  vertical-align: -4px;
+  margin-right: 0.25rem;
 }
 
 .contact-list a:hover {
