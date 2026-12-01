@@ -281,6 +281,7 @@ h2 {
   }
 
   .resume-footer {
+    display: none;
     padding: 1rem 1.5rem;
     flex-direction: column;
     align-items: flex-start;
@@ -292,6 +293,10 @@ h2 {
   body {
     background: none;
     padding: 0;
+  }
+
+  #projects-section {
+    display: none;
   }
 
   .resume-container {
