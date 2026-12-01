@@ -240,6 +240,26 @@ h2 {
   border-bottom: none;
 }
 
+/* Rodapé */
+.resume-footer {
+  grid-column: 1 / -1;
+  min-height: 64px;
+  padding: 1.1rem 2.5rem;
+  border-top: 1px solid var(--border);
+  background-color: #f8fafc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.footer-version {
+  color: var(--primary);
+  font-weight: 600;
+}
+
 /* Responsividade Mobile */
 @media (max-width: 768px) {
   .resume-container {
@@ -258,6 +278,12 @@ h2 {
   .main-column,
   .sidebar-column {
     padding: 1.5rem;
+  }
+
+  .resume-footer {
+    padding: 1rem 1.5rem;
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
 
